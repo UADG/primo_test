@@ -1,0 +1,13 @@
+cat <<'EOF' > .gitignore
+node_modules/
+dist/
+coverage/
+.vitest/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+.github/modernize/.runtime/
+EOF
